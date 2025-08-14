@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todo</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<main class="app">
+  <section class="card">
+    <header class="header">
+      <h1>Tasks</h1>
+      <div class="new">
+        <input id="new-input" type="text" placeholder="Add a new task">
+        <button id="add-btn" aria-label="Add">Add</button>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="filters" role="tablist">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+      </div>
+      <div class="bulk">
+        <button id="clear-completed">Clear Completed</button>
+      </div>
+    </div>
+
+    <ul id="list" class="list" aria-live="polite"></ul>
+
+    <footer class="footer">
+      <span id="left-count">0</span>
+      <div class="actions">
+        <button id="toggle-all">Toggle All</button>
+        <button id="export-json">Export</button>
+        <label class="import">
+          <input type="file" id="import-json" accept="application/json">
+          <span>Import</span>
+        </label>
+      </div>
+    </footer>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
